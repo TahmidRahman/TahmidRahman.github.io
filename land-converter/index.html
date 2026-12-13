@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>জমির হিসাব: Land Converter BD — কাঠা, শতক, বিঘা ক্যালকুলেটর</title>
+<meta name="description" content="জমির মাপ এক সেকেন্ডে — ফুট থেকে কাঠা, শতক, বিঘা। প্লটের দৈর্ঘ্য-প্রস্থ দিন, সাথে সাথে কাঠা জানুন। ফ্রি অ্যান্ড্রয়েড অ্যাপ।">
+<meta property="og:title" content="জমির হিসাব: Land Converter BD">
+<meta property="og:description" content="জমির মাপ এক সেকেন্ডে — কাঠা, শতক, বিঘা। ফ্রি অ্যান্ড্রয়েড অ্যাপ।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tahmidrahman.github.io/land-converter/">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/8xNCWUsnjTStogvAXT2TxsRVEIh4NoGZJ45sc9B6-VrKa8PRc50tjIL7uA7Oi0JFEyfWtOH_aBdcEfBnXaI_Ok8=s512">
+<link rel="icon" href="https://play-lh.googleusercontent.com/8xNCWUsnjTStogvAXT2TxsRVEIh4NoGZJ45sc9B6-VrKa8PRc50tjIL7uA7Oi0JFEyfWtOH_aBdcEfBnXaI_Ok8=s64">
+<style>
+  :root { --green:#1b7a3a; --dark:#0f4d24; --bg:#f3f8f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif; background:var(--bg); color:#1c1c1c; line-height:1.6; }
+  .wrap { max-width:520px; margin:0 auto; padding:28px 20px 40px; text-align:center; }
+  .icon { width:96px; height:96px; border-radius:22px; box-shadow:0 4px 14px rgba(0,0,0,.15); }
+  h1 { font-size:1.6rem; margin:14px 0 4px; color:var(--dark); }
+  .sub { margin:0 0 22px; color:#444; }
+  .cta { display:block; background:var(--green); color:#fff; text-decoration:none; font-size:1.2rem; font-weight:700; padding:16px; border-radius:14px; box-shadow:0 4px 12px rgba(27,122,58,.35); }
+  .cta:active { transform:scale(.98); }
+  .note { font-size:.85rem; color:#555; margin-top:8px; }
+  .card { background:#fff; border-radius:14px; padding:16px 18px; margin-top:24px; text-align:left; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+  .card h2 { font-size:1.05rem; margin:0 0 8px; color:var(--dark); }
+  .card ul { margin:0; padding-left:20px; }
+  .eg { font-weight:700; color:var(--green); }
+  footer { font-size:.75rem; color:#666; margin-top:26px; }
+  footer a { color:#666; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="icon" src="https://play-lh.googleusercontent.com/8xNCWUsnjTStogvAXT2TxsRVEIh4NoGZJ45sc9B6-VrKa8PRc50tjIL7uA7Oi0JFEyfWtOH_aBdcEfBnXaI_Ok8=s192" alt="জমির হিসাব অ্যাপ আইকন">
+  <h1>জমির হিসাব</h1>
+  <p class="sub">জমির মাপ এক সেকেন্ডে — কাঠা, শতক, বিঘা</p>
+
+  <a id="play" class="cta" href="https://play.google.com/store/apps/details?id=com.tahmid131.jomirhisab">▶ Google Play থেকে ফ্রি ডাউনলোড</a>
+  <p class="note">অ্যান্ড্রয়েড · ফ্রি · ইন্টারনেট ছাড়াই হিসাব চলে</p>
+
+  <div class="card">
+    <h2>এক নজরে</h2>
+    <ul>
+      <li><span class="eg">৩০ × ৪০ ফুট = ১.৬৭ কাঠা</span> (২.৭৫ শতক)</li>
+      <li>ফুট, হাত, গজ, মিটার, লিংক বা চেইনে মাপ দিন</li>
+      <li>আয়তাকার, চার বাহু, আর আঁকাবাঁকা জমির মাপ</li>
+      <li>দেশে জমি কিনছেন? প্রবাস থেকেই মাপ মিলিয়ে নিন</li>
+    </ul>
+  </div>
+
+  <footer>
+    এটি একটি স্বাধীন, বেসরকারি অ্যাপ; কোনো সরকারি দপ্তরের সাথে সম্পৃক্ত নয়।
+    এককের মানের তথ্যসূত্র: <a href="https://minland.gov.bd/site/page/4e44d7ef-2c36-4483-aa4e-77b294de729c/Land-Measurement-Unit" rel="noopener">ভূমি মন্ত্রণালয়</a>।
+    <br><a href="privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+<script>
+  // Pass utm_* tags from this page's URL into the Play Store install referrer.
+  // Nothing is stored or sent anywhere; it only rewrites the button link.
+  (function () {
+    var q = new URLSearchParams(location.search), r = new URLSearchParams();
+    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) r.set(k, q.get(k)); });
+    if (!r.get('utm_source')) r.set('utm_source', 'website');
+    document.getElementById('play').href =
+      'https://play.google.com/store/apps/details?id=com.tahmid131.jomirhisab&referrer=' + encodeURIComponent(r.toString());
+  })();
+</script>
+</body>
+</html>
